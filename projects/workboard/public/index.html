@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Workboard</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><div><span class="eyebrow">PROJECT WORKSPACE</span><h1>Workboard</h1><p>Plan work, keep track of progress, and see what's next.</p></div><a href="/api/export.csv" class="export">Export CSV</a></header>
+<main>
+  <section class="metrics" id="metrics" aria-label="Task summary"></section>
+  <div class="toolbar"><label>Search<input type="search" id="search" placeholder="Find a task"></label><label>Project<select id="projectFilter"><option value="">All projects</option></select></label><label>Priority<select id="priorityFilter"><option value="">All priorities</option><option>low</option><option>medium</option><option>high</option></select></label><button class="primary" id="newTask">+ New task</button></div>
+  <div id="message" role="status" aria-live="polite"></div><section id="board" class="board" aria-label="Kanban board"></section>
+</main>
+<dialog id="editor"><form method="dialog" id="taskForm"><h2 id="dialogTitle">New task</h2><label>Title<input name="title" required maxlength="120" autofocus></label><label>Description<textarea name="description" maxlength="2000" rows="3"></textarea></label><div class="two"><label>Project<input name="project" maxlength="120" placeholder="General"></label><label>Due date<input name="dueDate" type="date"></label></div><div class="two"><label>Status<select name="status"><option value="backlog">Backlog</option><option value="todo">To do</option><option value="in-progress">In progress</option><option value="done">Done</option></select></label><label>Priority<select name="priority"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High</option></select></label></div><div class="actions"><button type="button" id="cancel">Cancel</button><button class="primary" type="submit">Save task</button></div></form></dialog>
+<script type="module" src="/app.js"></script>
+</body></html>
