@@ -4,16 +4,16 @@ A collection of software development projects, collaborative coursework and prog
 
 ## Projects I have worked on
 
-Browse the [projects directory](projects/) for descriptions, technical stacks, and links to original repositories.
+Browse the [projects directory](projects/) for project descriptions, technical stacks and links to the original repositories.
 
-| Project | Technologies / focus | Details |
+| Work | Focus | Details |
 | --- | --- | --- |
-| StreamSmart | React, TypeScript, Express, streaming UI and AI integration | [Project overview](projects/StreamSmart/) |
+| StreamSmart | React, TypeScript, Express, AI-assisted streaming UI | [Project overview](projects/StreamSmart/) |
 | PlatePlanner | Flutter, Dart, Python, meal planning | [Project overview](projects/PlatePlanner/) |
 | NOTAMs capstone | Java 21, Gradle, command-line tooling | [Project overview](projects/NOTAMs/) |
-| Compiler Construction Lab  | Compiler coursework; source unverified | [Project overview](projects/CompilerConstruction-Lab2/) |
+| Coursework and lab work | Programming course projects, systems labs, PDN and compiler construction | [Grouped coursework index](projects/coursework-and-lab-work/) |
 
-**Collaboration and attribution:** Projects maintained in other accounts are linked to their original repositories with credit to the team. Those entries are not claims of sole authorship or copies of the original source. The NOTAMs and Compiler Construction repositories were not accessible during this update.
+**Collaboration and attribution:** Team projects link to their original repositories with contributor credit. Some source repositories are inaccessible to the connected account, so their entries contain links and verified context rather than copied code.
 
 ## Algorithms and programming practice
 
