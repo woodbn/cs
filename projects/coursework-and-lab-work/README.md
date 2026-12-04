@@ -1,30 +1,25 @@
-# Coursework and lab work
+# Coursework and Lab Work
 
-This section groups university programming projects and laboratories by area of work rather than by assignment number. Each original repository is linked for source history and attribution.
+University programming assignments and laboratories grouped by technical area.
 
-## Programming project work — OU CS 2334
+## Algorithms and Java development
 
-Two course project repositories were provided:
+- Recursive binary search: assignment specifies recording visited indices and a missing-target sentinel. The supplied implementation returns null; tests and UML materials are included in the archive.
+- Static web generation: Java HTML generation with CSS and navigation, alongside Google Cloud VM and Nginx deployment instructions. The supplied generator retains starter placeholders.
+- Geographic trip visualization: Java Swing and JMapViewer assignment, trip data and supporting classes. The GUI driver is an unfinished scaffold.
 
-- **Programming project work** — [original GitHub repository](https://github.com/OU-CS2334/project3-woodbn)
-- **Additional programming project work** — [original GitHub repository](https://github.com/OU-CS2334/project5-woodbn)
+## Compiler construction and code generation
 
-## Programming lab work — OU CS 2334
+Collaborative C and Python string-search work, including search variants, code-generation objectives, interpreter integration objectives, Makefiles, unit-test scripts, coverage and benchmarking infrastructure. The archive includes a C variant named varBlake00 and its coverage driver.
 
-- **Programming lab work** — [GitHub source repository](https://github.com/OU-CS2334/lab10-woodbn)
-- **Additional programming lab work** — [GitHub source repository](https://github.com/OU-CS2334/lab11-woodbn)
+## Systems and performance
 
-## Systems and performance lab work
+Collaborative convolution and stencil optimization coursework in C. The archive includes multiple tuned variants, build and benchmark scripts, Python plotting scripts, and recorded performance comparisons.
 
-- **CS 4323 lab work** — [original GitLab repository](https://gitlab.com/lab00_11/cs4323lab0_11)
-- **PDN lab work** — [original GitLab repository](https://gitlab.com/group-12-lab-3/pdn-fa-25-lab03-12)
+## Additional coursework
 
-## Compiler construction lab work
+Other previously listed programming and PDN coursework remains grouped here; source archives for those entries have not yet been supplied.
 
-- **Compiler construction coursework** — [original team GitHub repository](https://github.com/madyteel/CompilerConstruction-Lab2)
+## Scope
 
-## Access and attribution
-
-As of this portfolio update, the GitHub connection could not read the OU-CS2334 repositories or the compiler construction repository (GitHub returned 404). The GitLab source pages could not be verified from the available public access. Repository names and course groupings are based on the supplied links; specific features, technologies, testing status and individual contributions are **not independently verified**.
-
-**This directory is an index, not a copy of the source code.** Original repositories retain their authors, licenses (where applicable), commit histories and team contributions. If access becomes available and copying is permitted, verified technical summaries or selected authorized code may be added.
+Descriptions reflect inspected archives, including unfinished starter material. No new test or benchmark runs are claimed. Collaborative and course-provided source files are not redistributed in this public portfolio without appropriate permission.

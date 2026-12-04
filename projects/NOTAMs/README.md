@@ -1,13 +1,21 @@
-# NOTAMs — capstone project
+# Smart NOTAM Prioritization System
 
-**Team project · University of Oklahoma capstone (Fall 2025)**
+**University of Oklahoma capstone · Group E · Fall 2025**
 
-An aviation Notice to Air Missions (NOTAM) project. The work previously discussed includes a Java 21 command-line prototype, Gradle build tooling, JUnit 5 tests and departure/destination airport arguments.
+A collaborative aviation software project designed to reduce information overload by retrieving and prioritizing Notices to Air Missions.
 
-**Original repository provided:** https://github.com/OUCapstoneFall2025/notams-project
+## Technical scope
 
-## Repository status
+- Java 21 and Gradle build tooling
+- FAA API wrapper, fetching and parsing components
+- NOTAM deduplication, scoring and prioritization
+- Plain and colored command-line output
+- JUnit 5 and Mockito tests, mock API data and optional live integration tests
 
-The link was **not accessible** to the connected GitHub account during this portfolio update (GitHub returned 404). That could indicate a private, moved or deleted repository. No source code was imported into this folder.
+The archived README documents a main CLI that parses departure and destination airport arguments but does not yet fetch NOTAMs through that entry point. Separate API and mock-data entry points are documented.
 
-Once access to the repository is available, this entry can be revised to link verified features, setup instructions and the original commit history. Team contributions should continue to be attributed accurately.
+## Development commands
+
+The original project documents `./gradlew runWithMockData`, `./gradlew test` and `./gradlew build`. Live integration requires FAA credentials.
+
+This portfolio summary is based on the supplied source archive. Tests have not been rerun; team source is not redistributed here.
