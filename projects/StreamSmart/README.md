@@ -1,23 +1,18 @@
 # StreamSmart
 
-**Human–Computer Interaction · Team project · Spring 2026**
-
-A streaming discovery prototype exploring AI recommendations, social interaction and viewing analytics.
+A streaming interface with personalized content discovery, AI recommendations, reviews, and viewing statistics.
 
 ## Technologies
 
-React, TypeScript, Vite, Express, Node.js and the OpenAI API.
+React, TypeScript, Vite, Express, Node.js, and OpenAI API.
 
 ## Features
 
-- Movie browsing, smart filters and continue-watching views
-- AI-assisted recommendations through a backend API
-- Social feed, reviews and viewing analytics
+- Browse movies and shows, apply filters, and continue watching.
+- Ask an AI assistant for movie recommendations.
+- View reviews, social activity, and watch-history analytics.
+- Navigate between browsing, account, and playback screens.
 
-The prototype uses sample data for some content and analytics. AI functionality requires an API key.
+The interface uses sample movie data and simulated analytics. AI requests use a separate backend and require an API key.
 
-## Team
-
-Nam Huynh, Blake Wood and Ryan Williams.
-
-This page summarizes the team project; the complete application source is not included here.
+**Course:** Human–Computer Interaction, Spring 2026.
