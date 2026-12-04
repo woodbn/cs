@@ -1,6 +1,6 @@
 # Smart NOTAM Prioritization System
 
-**University of Oklahoma capstone · Group E · Fall 2025**
+**University of Oklahoma capstone · Spring 2026**
 
 A collaborative aviation software project designed to reduce information overload by retrieving and prioritizing Notices to Air Missions.
 
