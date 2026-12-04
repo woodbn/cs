@@ -1,24 +1,26 @@
 # Computer Science Portfolio
 
-Software development projects, collaborative university coursework and programming practice.
+Software projects covering web development, backend programming, data processing, and algorithm design.
 
 ## Projects
 
 | Work | Technologies and focus |
 | --- | --- |
-| [StreamSmart](projects/StreamSmart/) | React, TypeScript, Express, AI-assisted streaming UI |
-| [PlatePlanner](projects/PlatePlanner/) | Flutter, Dart, Python, meal planning |
-| [NOTAMs](projects/NOTAMs/) | Java 21, Gradle, aviation capstone |
-| [Coursework and Lab Work](projects/coursework-and-lab-work/) | Programming, systems, performance and compiler construction |
-
-
+| [Task tracking web application](projects/workboard/) | JavaScript, Node.js, REST API, task management dashboard, automated tests |
+| [Document search engine](projects/local-search/) | Python, BM25 ranking, inverted indexes, command-line tools |
+| [Movie discovery and recommendation interface](projects/StreamSmart/) | React, TypeScript, Express, AI-assisted recommendations |
+| [Mobile meal planning application](projects/PlatePlanner/) | Flutter, Dart, Python, recipes and shopping lists |
+| [Aviation notice processing system](projects/NOTAMs/) | Java 21, Gradle, NOTAM prioritization and API integration |
+| [Programming and systems coursework](projects/coursework-and-lab-work/) | Java, C, algorithms, compiler construction and performance optimization |
 
 ## Programming practice
 
-[Algorithms](algorithms/) — Python binary search and unit tests.
+[Algorithms and tests](algorithms/) includes a Python binary search implementation with unit tests.
 
-Run the example tests with Python 3:
+Run the tests from the repository root:
 
 ```sh
 python -m unittest discover -s tests
 ```
+
+Each project folder contains its own README with setup and testing instructions.

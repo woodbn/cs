@@ -1,0 +1,14 @@
+{
+  "name": "workboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A task and project dashboard backed by a local JSON API",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "check": "node --check src/server.js && node --check src/store.js && node --check src/validation.js && node --check public/app.js"
+  },
+  "engines": {"node": ">=20"}
+}
