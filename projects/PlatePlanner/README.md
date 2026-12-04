@@ -1,18 +1,15 @@
 # PlatePlanner
 
-**Software development · Team project**
-
-A mobile application designed to help users organize recipes, plan meals and create shopping lists.
+A mobile meal planning app that helps users save recipes, organize meals, and prepare grocery lists.
 
 ## Technologies
 
-Flutter, Dart and Python.
+Flutter, Dart, and Python.
 
 ## Features
 
-- Recipe management and meal suggestions
-- Meal preparation and shopping-list flows
-- Nutrition and dietary preference screens
-- Backend API and tests
-
-Developed collaboratively as a university software project. This page describes the project rather than distributing the team source code.
+- Store and browse recipes.
+- Generate meal suggestions and preparation lists.
+- Organize shopping lists.
+- Track nutrition and dietary preferences.
+- Connect the mobile interface to a Python backend.
