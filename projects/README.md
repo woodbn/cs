@@ -1,13 +1,13 @@
 # Projects
 
-## Software development
+## Web and software applications
 
-- [StreamSmart](StreamSmart/) — AI-assisted streaming discovery prototype.
-- [PlatePlanner](PlatePlanner/) — Mobile meal planning application.
-- [NOTAMs](NOTAMs/) — Aviation capstone project.
+- [Task tracking web application](workboard/) — Kanban board with task management, filtering, reporting, and a JSON API.
+- [Movie discovery interface](StreamSmart/) — Streaming app prototype with AI recommendations, reviews, and analytics.
+- [Mobile meal planning application](PlatePlanner/) — Recipe organization, meal planning, shopping lists, and nutrition features.
 
-## University coursework
+## Backend and systems programming
 
-[Coursework and Lab Work](coursework-and-lab-work/) — Programming projects, systems and performance labs, and compiler construction.
-
-Collaborative projects are presented as team work. These pages are project summaries rather than complete source distributions.
+- [Local document search engine](local-search/) — Python inverted index, phrase matching, and BM25 search.
+- [Aviation notice processing system](NOTAMs/) — Java application for retrieving, organizing, and prioritizing NOTAMs.
+- [Coursework and Lab Work](coursework-and-lab-work/) — Programming assignments, compiler construction, and systems optimization.
