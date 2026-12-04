@@ -1,21 +1,19 @@
-# Smart NOTAM Prioritization System
+# NOTAMs
 
-**University of Oklahoma capstone · Group E · Fall 2025**
+An aviation tool for fetching and organizing Notices to Air Missions (NOTAMs).
 
-A collaborative aviation software project designed to reduce information overload by retrieving and prioritizing Notices to Air Missions.
+## Technologies
 
-## Technical scope
+Java 21, Gradle, JUnit 5, Mockito, and FAA API integration.
 
-- Java 21 and Gradle build tooling
-- FAA API wrapper, fetching and parsing components
-- NOTAM deduplication, scoring and prioritization
-- Plain and colored command-line output
-- JUnit 5 and Mockito tests, mock API data and optional live integration tests
+## Features
 
-The archived README documents a main CLI that parses departure and destination airport arguments but does not yet fetch NOTAMs through that entry point. Separate API and mock-data entry points are documented.
+- Request and parse NOTAM data.
+- Remove duplicate notices.
+- Rank notices by relevance and severity.
+- Format results for terminal output.
+- Test parsing and prioritization with mock data.
 
-## Development commands
+The uploaded source archive includes API components and test utilities. Its main command-line entry point is still being connected to the full retrieval flow.
 
-The original project documents `./gradlew runWithMockData`, `./gradlew test` and `./gradlew build`. Live integration requires FAA credentials.
-
-This portfolio summary is based on the supplied source archive. Tests have not been rerun; team source is not redistributed here.
+**Course:** Computer Science Capstone, Fall 2025.
