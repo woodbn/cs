@@ -19,4 +19,4 @@ C implementations covering loop transformations and convolution kernels.
 - [Loop splitting](performance-optimization/loop_split.c)
 - [Loop interchange](performance-optimization/loop_interchange.c)
 
-Additional CS 2334, CS 4323, and PDN coursework covers algorithms, software construction, testing, and performance analysis.
+
