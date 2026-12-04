@@ -31,4 +31,4 @@ Open http://127.0.0.1:3000. Tasks are stored in data/tasks.json. Set DATA_FILE t
 
 **Implementation:** Validated JSON input, serialized writes with atomic file replacement, safe DOM rendering, responsive layout, and automated API tests.
 
-This is designed for local use. It has no authentication and should not be exposed to the public internet without adding access controls.
+This is designed for local use.
